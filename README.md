@@ -1,8 +1,7 @@
 # Advanced VLSI Engineering Portfolio 2027
 
-**Author:** Rahul R (`rahul-6266`)  
-**Education:** B.E. Electronics & Communication Engineering (VLSI Specialization, May 2027) — Sri Venkateshwara College of Engineering, Sriperumbudur  
-**Training:** Enrolled in **Maven Silicon Advanced VLSI Design & Verification** training *(in progress)*  
+**Author:** R Rahul (`rahul-6266`)  
+**Education:** B.E. Electronics & Communication Engineering (VLSI Specialization, May 2027) — Sri Venkateshwara College of Engineering, Sriperumbudur    
 **Focus:** ASIC RTL Design, SystemVerilog Verification, CDC, NoC, DFT/MBIST, Low-Power RTL, Accelerators, and Open-Source RTL-to-GDSII Flow.
 
 ## Complete Project Index (All 10 Repositories CI-Verified)
